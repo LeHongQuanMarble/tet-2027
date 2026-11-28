@@ -1,0 +1,13 @@
+{
+  "name": "tet-2027",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.0",
+    "linkedom": "0.18.9"
+  }
+}
